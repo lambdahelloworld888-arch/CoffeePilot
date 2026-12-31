@@ -1,0 +1,5 @@
+<?xml version="1.0" ?>
+<jpackage-state version="25" platform="windows">
+  <app-version>1.0.0</app-version>
+  <main-launcher>麦穗咖啡</main-launcher>
+  <main-class>com.maisui.cafe.Main</main-class></jpackage-state>
